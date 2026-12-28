@@ -5,10 +5,10 @@ Update 1.0.4 (`v262144`) of the Switch release: both games in one program. `main
 
 ## Status
 
-Both games play on one device, in a build of the app with this profile inside. App 0.2.3 cannot play the kit from a `.pnk`. It needs two changes in the app:
+Both games play on one device, in a build of the app with this profile inside. The kit needs two changes in the app that 0.2.3 does not have:
 
-- [peanuts-native #3988](https://github.com/igawa6/peanuts-native/pull/3988): the app does not read the `guest_vulkan` row of a game that only a kit adds.
-- `optimalBufferCopyRowPitchAlignment` has to be 1 for the game. Turnip says 128, and then every picture the game loads is sheared. The request for it is linked in the kit's pull request.
+- [peanuts-native #4010](https://github.com/igawa6/peanuts-native/pull/4010): the app reads the `guest_vulkan` row of a kit. It is in `dev` and comes with 0.3.0; `kit.toml` asks for it as `kit.guest_vulkan`.
+- `optimalBufferCopyRowPitchAlignment` has to be 1 for the game. Turnip says 128, and then every picture the game loads is sheared. That is [peanuts-native #4105](https://github.com/igawa6/peanuts-native/issues/4105), still open. It has no feature name yet, so `kit.toml` cannot ask for it.
 
 ## Tested on
 
