@@ -1,0 +1,4 @@
+# kit notes	format 1
+known	Does not start in app 0.2.3. It waits for two changes in the app.
+version	1.0.0	2026-12-25	0.2.3
+new	Builds update 1.0.4 and plays both games, at up to 60 fps.	Dooode
